@@ -1,0 +1,58 @@
+/* HomePage.css */
+
+/* Fond de la page */
+body {
+  background-image: url('public/BQYb4Cl.jpg');
+background-position: center;
+background-size: contain;
+}
+
+/* Champ de recherche */
+.mb-4 {
+  margin-bottom: 2rem; 
+}
+
+/* Grille d'équipes */
+.pokemon-grid {
+   display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Carte d'équipe */
+
+
+.team-card:hover {
+  transform: scale(1);
+
+}
+
+/* Titre de l'équipe */
+
+
+
+
+
+/* Description de l'équipe */
+.team-card p {
+  font-size: 0.9rem;
+  margin-bottom: 15px;
+  color: #555;
+  text-align: center;
+}
+
+/* Liste des Pokémon dans l'équipe */
+.team-card .d-flex.gap-3.flex-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+/* Pokémon individuel */
+.team-card .pokemon-card {
+  width: 120px; /* plus petit pour équipe */
+  margin: 0;
+}
+
